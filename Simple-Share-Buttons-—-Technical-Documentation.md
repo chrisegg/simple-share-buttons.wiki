@@ -24,7 +24,6 @@
 - `SIMPLE_SHARE_PLUGIN_DIR` — Plugin directory path
 - `SIMPLE_SHARE_PLUGIN_URL` — Plugin directory URL
 
----
 
 ## What the Plugin Does
 
@@ -80,7 +79,6 @@ If `collapsed` is 0 or omitted: all icons are visible.
 - `aria-hidden` on decorative SVGs
 - `prefers-reduced-motion` disables transitions when requested
 
----
 
 ## How to Use It
 
@@ -145,7 +143,6 @@ If `collapsed` is 0 or omitted: all icons are visible.
 3. **Widget / block** — Use a Shortcode block and paste `[simple_share]`
 4. **PHP hook** — Use a filter/action hook that outputs shortcodes
 
----
 
 ## Technical Reference
 
@@ -191,7 +188,6 @@ If `collapsed` is 0 or omitted: all icons are visible.
 - Click outside any `.share-menu-container` closes all expanded menus
 - Escape key closes the expanded menu and refocuses its toggle
 
----
 
 ## Styling
 
@@ -221,7 +217,6 @@ If `collapsed` is 0 or omitted: all icons are visible.
 
 The `size` attribute is accepted and sanitized but is not yet applied to the rendered HTML. Responsive sizing is handled via breakpoints in `style.css` (768px and 480px).
 
----
 
 ## File Structure
 
@@ -239,7 +234,6 @@ simple-share-buttons/
 └── TECHNICAL-DOCUMENTATION.md # This document
 ```
 
----
 
 ## Extending the Plugin
 
@@ -252,7 +246,6 @@ To add a new network, edit [includes/networks.php](includes/networks.php):
 
 Network slugs must match across these three functions.
 
----
 
 ## Browser Support
 
@@ -261,14 +254,12 @@ Network slugs must match across these three functions.
 
 Uses standard DOM APIs and no special polyfills.
 
----
 
 ## Dependencies
 
 - WordPress 5.0+ (for `has_shortcode`)
 - No external libraries or CDNs
 
----
 
 ## Security
 
